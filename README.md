@@ -26,7 +26,7 @@ using **Qwen3.5-9B** for local visual-language scoring.
 
 ## News
 
-- **[2026.12.8]** 🚀 The MSESpace code is now available!
+- **[2026.12.10]** 🚀 The MSESpace code is now available!
 - **[2026.12.1]** 🎉 MSESpace has been accepted to **AAAI 2027**!
 
 ## Dataset
